@@ -14,12 +14,13 @@ public class ProductoRepository {
 
     public void guardar(Producto producto) {
         productos.add(producto);
-        
+
     }
 
     public Producto buscarPorId(int id) {
         for (Producto p : productos) {
             if (p.getId() == id) {
+                
                 return p;
             }
         }
